@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-900 text-white scroll-smooth">
+
+    <!-- Header -->
+    <header class="bg-black sticky top-0 z-50">
+        <nav class="container mx-auto flex justify-between items-center p-5">
+
+            <h1 class="text-3xl font-bold text-green-400">
+                🎵 Musicify
+            </h1>
+
+            <ul class="hidden md:flex gap-8 font-medium">
+                <li><a href="#home" class="hover:text-green-400">Home</a></li>
+                <li><a href="#songs" class="hover:text-green-400">Songs</a></li>
+                <li><a href="#playlist" class="hover:text-green-400">Playlist</a></li>
+                <li><a href="#contact" class="hover:text-green-400">Contact</a></li>
+            </ul>
+
+            <button class="bg-green-500 px-4 py-2 rounded-full hover:bg-green-600">
+                Login
+            </button>
+
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="container mx-auto px-6 py-20">
+
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+
+                <div>
+
+                    <h2 class="text-5xl md:text-7xl font-bold mb-6">
+                        Feel The Beat
+                    </h2>
+
+                    <p class="text-gray-400 text-xl mb-8">
+                        Stream millions of songs and enjoy your favourite music anywhere, anytime.
+                    </p>
+
+                    <button id="playNowBtn"
+                        class="bg-green-500 px-8 py-4 rounded-full text-lg hover:bg-green-600 transition">
+
+                        Start Listening
+
+                    </button>
+
+                </div>
+
+                <div>
+
+                    <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800" alt="Music"
+                        class="rounded-3xl shadow-2xl">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Active Music Status -->
+        <p id="musicStatus" class="text-green-400 mt-4 text-lg">
+            Ready to Play 🎵
+        </p>
+
+        <!-- Stats Section -->
+        <section class="py-12">
+
+            <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+
+                <div>
+                    <h3 class="text-4xl font-bold text-green-400">10M+</h3>
+                    <p>Songs</p>
+                </div>
+
+                <div>
+                    <h3 class="text-4xl font-bold text-green-400">500K+</h3>
+                    <p>Artists</p>
+                </div>
+
+                <div>
+                    <h3 class="text-4xl font-bold text-green-400">100+</h3>
+                    <p>Countries</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Featured Songs -->
+        <section id="songs" class="py-10 px-5">
+
+            <h2 class=" text-3xl font-bold text-center mb-10">
+                Featured Songs
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Song Card 1 -->
+                <div
+                    class="bg-gray-800 rounded-2xl overflow-hidden shadow-lg hover:scale-105 hover:shadow-green-500/30 transition duration-300 text-center p-4">
+                    <img src="https://picsum.photos/300/300?random=1" alt="song"
+                        class="rounded-xl mb-4 w-full h-60 object-cover">
+
+                    <h3 class="text-xl font-bold">
+                        Believer
+                    </h3>
+
+                    <p class="text-gray-400">
+                        Imagine Dragons
+                    </p>
+
+                    <button class="mt-4 bg-green-500 px-4 py-2 rounded hover:bg-green-600">
+                        Play
+                    </button>
+                </div>
+
+                <!-- Song Card 2 -->
+                <div
+                    class="bg-gray-800 rounded-2xl overflow-hidden shadow-lg hover:scale-105 hover:shadow-green-500/30 transition duration-300 text-center p-4">
+                    <img src="https://picsum.photos/300/300?random=2" alt="song"
+                        class="rounded-xl mb-4 w-full h-60 object-cover">
+
+                    <h3 class="text-xl font-bold">
+                        Shape Of You
+                    </h3>
+
+                    <p class="text-gray-400">
+                        Ed Sheeran
+                    </p>
+
+                    <button class="mt-4 bg-green-500 px-4 py-2 rounded hover:bg-green-600">
+                        Play
+                    </button>
+                </div>
+
+                <!-- Song Card 3 -->
+                <div
+                    class="bg-gray-800 rounded-2xl overflow-hidden shadow-lg hover:scale-105 hover:shadow-green-500/30 transition duration-300 text-center p-4">
+                    <img src="https://picsum.photos/300/300?random=3" alt="song"
+                        class="rounded-xl mb-4 w-full h-60 object-cover">
+
+                    <h3 class="text-xl font-bold">
+                        Perfect
+                    </h3>
+
+                    <p class="text-gray-400">
+                        Ed Sheeran
+                    </p>
+
+                    <button class="mt-4 bg-green-500 px-4 py-2 rounded hover:bg-green-600">
+                        Play
+                    </button>
+                </div>
+
+                <!-- Song Card 4 -->
+                <div
+                    class="bg-gray-800 rounded-2xl overflow-hidden shadow-lg hover:scale-105 hover:shadow-green-500/30 transition duration-300 text-center p-4">
+                    <img src="https://picsum.photos/300/300?random=4" alt="song"
+                        class="rounded-xl mb-4 w-full h-60 object-cover">
+
+                    <h3 class="text-xl font-bold">
+                        Faded
+                    </h3>
+
+                    <p class="text-gray-400">
+                        Alan Walker
+                    </p>
+
+                    <button class="mt-4 bg-green-500 px-4 py-2 rounded hover:bg-green-600">
+                        Play
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Search Form -->
+        <section class="py-10 px-5">
+
+            <h2 class="text-3xl font-bold text-center mb-6">
+                Search Song
+            </h2>
+
+            <form class="flex flex-col md:flex-row gap-4 justify-center max-w-2xl mx-auto">
+
+                <input type="text" placeholder="Search your favourite song..." class="flex-1 p-4 rounded-xl text-black">
+
+                <button type="submit" class="bg-green-500 px-8 py-4 rounded-xl hover:bg-green-600">
+
+                    Search
+
+                </button>
+
+            </form>
+
+            </form>
+
+        </section>
+
+        <!-- Registration Form -->
+        <h2>Register for Premium Membership</h2>
+
+        <form>
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+            <button type="submit">Register</button>
+        </form>
+
+        <!-- Playlist Table -->
+        <section id="playlist" class="py-10 px-5 overflow-x-auto">
+
+            <h2 class="text-3xl font-bold text-center mb-6">
+                Playlist
+            </h2>
+
+            <table class="w-full bg-gray-800 rounded-xl overflow-hidden">
+
+                <thead>
+                    <tr class="bg-green-500 text-black">
+                        <th class="p-3">No</th>
+                        <th class="p-3">Song</th>
+                        <th class="p-3">Artist</th>
+                        <th class="p-3">Duration</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr class="text-center border-t border-gray-600">
+                        <td class="p-3">1</td>
+                        <td>Believer</td>
+                        <td>Imagine Dragons</td>
+                        <td>3:24</td>
+                    </tr>
+
+                    <tr class="text-center border-t border-gray-600">
+                        <td class="p-3">2</td>
+                        <td>Shape Of You</td>
+                        <td>Ed Sheeran</td>
+                        <td>4:10</td>
+                    </tr>
+
+                    <tr class="text-center border-t border-gray-600">
+                        <td class="p-3">3</td>
+                        <td>Perfect</td>
+                        <td>Ed Sheeran</td>
+                        <td>4:22</td>
+                    </tr>
+
+                    <tr class="text-center border-t border-gray-600">
+                        <td class="p-3">4</td>
+                        <td>Faded</td>
+                        <td>Alan Walker</td>
+                        <td>3:32</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-black mt-20 py-10">
+        <div class="container mx-auto text-center">
+
+            <h2 class="text-2xl font-bold text-green-400 mb-4">
+                🎵 Musicify
+            </h2>
+
+            <p class="text-gray-400">
+                Listen. Feel. Repeat.
+            </p>
+
+            <p class="mt-4 text-sm text-gray-500">
+                © 2026 Musicify. All Rights Reserved.
+            </p>
+
+        </div>
+
+        <div class="flex justify-center gap-6 mt-4">
+
+            <a href="#">Home</a>
+
+            <a href="#">Playlist</a>
+
+            <a href="#">Contact</a>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
