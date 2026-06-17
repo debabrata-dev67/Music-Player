@@ -28,9 +28,9 @@
                 <li><a href="#contact" class="hover:text-green-400">Contact</a></li>
             </ul>
 
-            <button class="bg-green-500 px-4 py-2 rounded-full hover:bg-green-600">
+            <a href="login.html" class="bg-green-500 px-4 py-2 rounded-full hover:bg-green-600">
                 Login
-            </button>
+            </a>
 
         </nav>
     </header>
@@ -200,17 +200,55 @@
 
             <form class="flex flex-col md:flex-row gap-4 justify-center max-w-2xl mx-auto">
 
-                <input type="text" placeholder="Search your favourite song..." class="flex-1 p-4 rounded-xl text-black">
+                <input type="text" id="searchInput" placeholder="Search your favourite song..."
+                    class="flex-1 p-4 rounded-xl text-black">
 
                 <button type="submit" class="bg-green-500 px-8 py-4 rounded-xl hover:bg-green-600">
 
                     Search
 
                 </button>
-
             </form>
+        </section>
 
-            </form>
+        <!-- ADD NEW SONg -->
+        <section class="py-10 px-5">
+
+            <h2 class="text-3xl font-bold text-center mb-6">
+                Add New Song
+            </h2>
+
+            <div class="max-w-md mx-auto space-y-4">
+
+                <input type="text" id="songName" placeholder="Song Name" class="w-full p-3 rounded text-black">
+
+                <input type="text" id="artistName" placeholder="Artist Name" class="w-full p-3 rounded text-black">
+
+                <input type="text" id="songDuration" placeholder="Duration" class="w-full p-3 rounded text-black">
+
+                <button id="addSongBtn" class="bg-green-500 px-6 py-3 rounded w-full">
+
+                    Add Song
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="py-10 px-5">
+
+            <h2 class="text-3xl font-bold text-center mb-6">
+                My Songs
+            </h2>
+
+            <h3 id="playlistCount" class="text-center text-green-400 text-xl mb-4">
+                Playlist Songs: 0
+            </h3>
+
+            <div id="songContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            </div>
 
         </section>
 
@@ -277,6 +315,8 @@
 
         </section>
 
+
+
     </main>
 
     <!-- Footer -->
@@ -299,11 +339,17 @@
 
         <div class="flex justify-center gap-6 mt-4">
 
-            <a href="#">Home</a>
+            <a href="#home" class="hover:text-green-400">
+                Home
+            </a>
 
-            <a href="#">Playlist</a>
+            <a href="#playlist" class="hover:text-green-400">
+                Playlist
+            </a>
 
-            <a href="#">Contact</a>
+            <a href="#contact" class="hover:text-green-400">
+                Contact
+            </a>
 
         </div>
 
